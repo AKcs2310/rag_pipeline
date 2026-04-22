@@ -169,4 +169,4 @@ These components are generated dynamically at runtime
 👨‍💻 Author
 
 Ankit Kumar Gupta
-GitHub: (add your profile link here)
+GitHub: https://github.com/AKcs2310/rag_pipeline
